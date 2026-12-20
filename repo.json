@@ -1,0 +1,9 @@
+{
+  "index_v2": "https://raw.githubusercontent.com/jomacezu/otakus-repo/repo/index.pb",
+  "meta": {
+    "name": "otakus-ml",
+    "shortName": "otakus-ml",
+    "website": "https://github.com/jomacezu/otakus-repo",
+    "signingKeyFingerprint": "9fe4e49bb9ea47aed3a19d2595609df20bd9d8c219b1eb31440cbcd68d1337d4"
+  }
+}

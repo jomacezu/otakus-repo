@@ -28,6 +28,26 @@
         ]
       },
       {
+        "name": "Anichi",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.anichi",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/jomacezu/otakus-repo/repo/apk/aniyomi-all.anichi-v16.15.apk",
+          "iconUrl": "https://raw.githubusercontent.com/jomacezu/otakus-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.anichi.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "15",
+        "versionName": "16.15",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "397435779255465054",
+            "name": "Anichi",
+            "language": "all",
+            "homeUrl": "https://anichi.cz"
+          }
+        ]
+      },
+      {
         "name": "AniDB",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.anidb",
         "resources": {
@@ -64,6 +84,33 @@
             "name": "Anikage",
             "language": "all",
             "homeUrl": "https://anikage.cc"
+          }
+        ]
+      },
+      {
+        "name": "Anikoto",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.anikoto",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/jomacezu/otakus-repo/repo/apk/aniyomi-all.anikoto-v16.15.apk",
+          "iconUrl": "https://raw.githubusercontent.com/jomacezu/otakus-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.anikoto.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "15",
+        "versionName": "16.15",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6307843123091083312",
+            "name": "Anikoto",
+            "language": "all",
+            "homeUrl": "https://anikototv.bz",
+            "mirrorUrls": [
+              "https://anikototv.bz",
+              "https://anikoto.cz",
+              "https://anikoto.me",
+              "https://anikoto.net",
+              "https://anikototv.se"
+            ]
           }
         ]
       },
@@ -151,6 +198,46 @@
         ]
       },
       {
+        "name": "AnimeSogo",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.animesogo",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/jomacezu/otakus-repo/repo/apk/aniyomi-all.animesogo-v16.14.apk",
+          "iconUrl": "https://raw.githubusercontent.com/jomacezu/otakus-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.animesogo.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "14",
+        "versionName": "16.14",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "2432890550297854789",
+            "name": "AnimeSogo",
+            "language": "all",
+            "homeUrl": "https://animesogo.to"
+          }
+        ]
+      },
+      {
+        "name": "AnimeSuge",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.animesuge",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/jomacezu/otakus-repo/repo/apk/aniyomi-all.animesuge-v16.14.apk",
+          "iconUrl": "https://raw.githubusercontent.com/jomacezu/otakus-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.animesuge.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "14",
+        "versionName": "16.14",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "6356901054874818280",
+            "name": "AnimeSuge",
+            "language": "all",
+            "homeUrl": "https://animesuge.cz"
+          }
+        ]
+      },
+      {
         "name": "AnimeTake",
         "packageName": "eu.kanade.tachiyomi.animeextension.all.animetake",
         "resources": {
@@ -207,6 +294,29 @@
             "name": "AniPM",
             "language": "all",
             "homeUrl": "https://anipm.pk"
+          }
+        ]
+      },
+      {
+        "name": "AniWave (Unoriginal)",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.aniwave",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/jomacezu/otakus-repo/repo/apk/aniyomi-all.aniwave-v16.17.apk",
+          "iconUrl": "https://raw.githubusercontent.com/jomacezu/otakus-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.aniwave.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "17",
+        "versionName": "16.17",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "5895778627224728263",
+            "name": "AniWave (Unoriginal)",
+            "language": "all",
+            "homeUrl": "https://animewave.to",
+            "mirrorUrls": [
+              "https://animewave.to"
+            ]
           }
         ]
       },
@@ -341,6 +451,30 @@
               "https://kisskh.co",
               "https://kisskh.id",
               "https://kisskh.is"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "AnimeKai (Unoriginal)",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.kotokai",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/jomacezu/otakus-repo/repo/apk/aniyomi-all.kotokai-v16.15.apk",
+          "iconUrl": "https://raw.githubusercontent.com/jomacezu/otakus-repo/repo/icon/eu.kanade.tachiyomi.animeextension.all.kotokai.png"
+        },
+        "extensionLib": "16",
+        "versionCode": "15",
+        "versionName": "16.15",
+        "contentWarning": "CONTENT_WARNING_MIXED",
+        "sources": [
+          {
+            "id": "1053948820712121108",
+            "name": "AnimeKai (Unoriginal)",
+            "language": "all",
+            "homeUrl": "https://animekaitv.to",
+            "mirrorUrls": [
+              "https://animekaitv.to",
+              "https://anikaitv.to"
             ]
           }
         ]
